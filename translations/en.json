@@ -59,6 +59,10 @@
   },
   "projects_data": [
     {
+      "title": "Prospect Engine - Client Management Platform",
+      "description": "Prospect Engine is a multi-user web platform that helps freelancers manage their client relationships: contacts, conversations, calls, quotes and won projects, all in one place. Built with Django 5 and PostgreSQL, with each account's data isolated by row-level security, encrypted credentials, Google and GitHub sign-in, and two-step verification. Includes a deals board, AI-assisted drafting, results analytics, and an installable mobile version with notifications."
+    },
+    {
       "title": "Avenir Claire Voyance — Consulting Platform",
       "description": "Avenir Claire Voyance is a consulting platform for client bookings, consultant management, payments, real-time messaging and admin operations. Built with Django 5, Django REST Framework, Channels & Celery and Angular 19 + PrimeNG, deployed on AWS ECS Fargate with Terraform, ECR/RDS/S3, GitHub Actions OIDC and AWS Secrets Manager. Features consultation packs, WebSocket chat & presence, Stripe wallet, and role-based admin workflows."
     },

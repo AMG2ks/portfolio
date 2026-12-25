@@ -131,6 +131,12 @@ def get_portfolio_data():
     # Project configs (static) — merged with translations.get('projects_data')
     _project_configs = [
         {
+            'id': 6,
+            'technologies': ['Django', 'PostgreSQL', 'JavaScript', 'Docker', 'Claude API', 'OAuth 2.0', 'PWA'],
+            'live_url': '#',
+            'image': 'prospect_engine.png'
+        },
+        {
             'id': 5,
             'technologies': ['Django', 'Angular', 'PostgreSQL', 'Redis', 'Celery', 'Django Channels', 'AWS', 'Terraform', 'PrimeNG'],
             'live_url': 'https://avenirclairevoyance.com/',

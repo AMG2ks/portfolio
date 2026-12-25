@@ -59,6 +59,10 @@
   },
   "projects_data": [
     {
+      "title": "Prospect Engine - منصة لإدارة العملاء",
+      "description": "Prospect Engine منصة ويب متعددة المستخدمين تساعد المستقلين على إدارة علاقاتهم مع العملاء: جهات الاتصال والمحادثات والمكالمات وعروض الأسعار والمشاريع المبرمة، في مكان واحد. بُنيت باستخدام Django 5 و PostgreSQL، مع عزل بيانات كل حساب (row-level security) وتشفير بيانات الوصول وتسجيل الدخول عبر Google و GitHub والتحقق بخطوتين. تتضمن لوحة لمتابعة الصفقات، ومساعدة في الصياغة بالذكاء الاصطناعي، وتحليلاً للنتائج، ونسخة للجوال قابلة للتثبيت مع إشعارات."
+    },
+    {
       "title": "Avenir Claire Voyance — منصة الاستشارات",
       "description": "Avenir Claire Voyance هي منصة استشارات لحجوزات العملاء وإدارة المستشارين والمدفوعات والمراسلة الفورية وعمليات الإدارة. مبنية بـ Django 5 و Django REST Framework و Channels و Celery و Angular 19 + PrimeNG، ومنشورة على AWS ECS Fargate باستخدام Terraform و ECR/RDS/S3 و GitHub Actions OIDC و AWS Secrets Manager. تتضمن باقات الاستشارات، دردشة WebSocket والحضور، محفظة Stripe، وسير عمل إداري قائم على الأدوار."
     },
